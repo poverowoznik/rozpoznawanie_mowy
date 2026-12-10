@@ -5,8 +5,6 @@
 **Autor / grupa:** Jakub Powroźnik, Grupa 5.03  
 **Data:** 10.12.2026
 
-**Notatnik:** [cwiczenie_09_wykonane.ipynb](cwiczenie_09_wykonane.ipynb)  
-**Pełna tabela zdań i predykcji:** [predykcje.csv](predykcje.csv)
 
 ## 1. Cel ćwiczenia
 
