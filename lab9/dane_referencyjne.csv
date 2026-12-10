@@ -1,0 +1,31 @@
+﻿id,część,zdanie,etykieta_ręczna,trudność,uzasadnienie
+O01,ogólna,"Pokój był czysty i wygodny, chętnie tu wrócę.",pozytywny,,Wyraźna pochwała pobytu.
+O02,ogólna,"Zupa była pyszna, a porcja naprawdę duża.",pozytywny,,Wyraźna pochwała posiłku.
+O03,ogólna,"Nie żałuję wizyty u tego fryzjera, fryzura jest świetna.",pozytywny,negacja,Negacja żalu i jawna pochwała.
+O04,ogólna,"Po naprawie rower znów hamuje od razu, nawet na mokrej drodze.",pozytywny,ocena pośrednia,Przywrócona skuteczność hamowania jest korzyścią.
+O05,ogólna,"Na stolik czekaliśmy długo, ale jedzenie było znakomite i warto było czekać.",pozytywny,pochwała z krytyką,Końcowy osąd wprost uznaje posiłek za wart czekania.
+O06,ogólna,Biblioteka jest czynna od ósmej do szesnastej.,neutralny,,Informacja o godzinach otwarcia.
+O07,ogólna,Pociąg do Krakowa odjeżdża z peronu drugiego.,neutralny,,Informacja organizacyjna bez oceny.
+O08,ogólna,W pudełku znajdują się dwie filiżanki i instrukcja.,neutralny,,Opis zawartości bez oceny.
+O09,ogólna,"Nie oceniam jeszcze tego kursu, byłem dopiero na pierwszym spotkaniu.",neutralny,negacja,Autor wprost wstrzymuje ocenę.
+O10,ogólna,Przychodnia mieści się na pierwszym piętrze budynku.,neutralny,,Informacja o lokalizacji.
+O11,ogólna,"Obsługa była nieuprzejma, więcej tu nie przyjdę.",negatywny,,Jawna krytyka i odmowa powrotu.
+O12,ogólna,Nowe buty rozkleiły się po jednym spacerze.,negatywny,ocena pośrednia,Bardzo szybkie uszkodzenie oznacza niespełnienie funkcji.
+O13,ogólna,"Cudownie, znowu odwołali mój autobus i spóźnię się do pracy.",negatywny,ironia,Pozorna pochwała kontrastuje z jednoznacznie niekorzystnym zdarzeniem.
+O14,ogólna,"Ekran ma piękne kolory, ale telefon ciągle się wyłącza i nie da się go używać.",negatywny,pochwała z krytyką,Brak użyteczności przeważa nad zaletą ekranu.
+O15,ogólna,"Nie polecam tego hotelu, w pokoju było brudno i zimno.",negatywny,negacja,Odradzanie pobytu i jawne wady.
+F01,finansowa,Zysk netto spółki wzrósł o 25 procent rok do roku.,pozytywny,,Wzrost zysku jest korzystny dla spółki.
+F02,finansowa,"Spółka podpisała rentowny kontrakt, który zwiększy jej przychody.",pozytywny,,Rentowny kontrakt poprawia perspektywy spółki.
+F03,finansowa,Koszty obsługi długu spółki spadły mimo wzrostu stóp procentowych.,pozytywny,ocena pośrednia,Niższe obciążenie finansowe jest korzystne dla spółki.
+F04,finansowa,Spółka nie poniosła zapowiadanej straty i zakończyła rok z zyskiem.,pozytywny,negacja,"Zaprzeczono stracie, a wynik jest dodatni."
+F05,finansowa,"Przychody spadły, ale dzięki większej marży zysk netto spółki wzrósł o połowę.",pozytywny,pochwała z krytyką,Końcowy wzrost zysku przeważa nad spadkiem przychodów.
+F06,finansowa,Spółka opublikuje raport kwartalny 15 maja.,neutralny,,Sam termin publikacji nie ocenia sytuacji spółki.
+F07,finansowa,Zarząd przedstawił harmonogram walnego zgromadzenia.,neutralny,,Informacja organizacyjna bez skutku ekonomicznego.
+F08,finansowa,Akcje spółki są notowane na rynku głównym giełdy.,neutralny,,Opis miejsca notowania.
+F09,finansowa,Spółka nie zmieniła wcześniej opublikowanej prognozy wyników.,neutralny,negacja,Brak zmiany bez informacji o poziomie prognozy nie wyznacza kierunku oceny.
+F10,finansowa,Rok obrotowy spółki kończy się 31 grudnia.,neutralny,,Informacja o okresie sprawozdawczym.
+F11,finansowa,Spółka odnotowała stratę netto i utraciła płynność finansową.,negatywny,,Strata i utrata płynności są niekorzystne dla spółki.
+F12,finansowa,"Główny klient zerwał umowę, przez co spółka straci jedną trzecią przychodów.",negatywny,ocena pośrednia,Utrata istotnej części przychodów pogarsza perspektywy spółki.
+F13,finansowa,Spółka nie otrzymała kredytu potrzebnego do spłaty wymagalnego zadłużenia.,negatywny,negacja,Brak finansowania spłaty oznacza problem dla spółki.
+F14,finansowa,"Sprzedaż wzrosła, ale skok kosztów doprowadził spółkę do rekordowej straty.",negatywny,pochwała z krytyką,Rekordowa strata przeważa nad wzrostem sprzedaży.
+F15,finansowa,Świetny wynik: spółka właśnie straciła największego odbiorcę i grozi jej bankructwo.,negatywny,ironia,Pozorna pochwała jest sprzeczna z utratą klienta i zagrożeniem upadłością.
