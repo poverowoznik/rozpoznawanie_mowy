@@ -5,9 +5,6 @@
 **Autor / grupa:** Jakub Powroźnik, Grupa 5.03  
 **Data:** 10.12.2026
 
-**Notatnik:** [lab07.ipynb](lab07.ipynb)  
-**Checkpoint do lab 08:** [best.pt](best.pt)
-
 ## 1. Cel ćwiczenia
 
 Wytrenowałem model przewidujący następny znak na korpusie przygotowanym na laboratorium 6. Porównałem jednowarstwowe GRU i LSTM przy tych samych danych, oknach i budżecie aktualizacji. Wybrany wariant trenowałem dłużej, zapisałem checkpoint o najniższej stracie walidacyjnej, oceniłem go na odłożonym teście i sprawdziłem generowanie po wczytaniu w świeżej sesji.
@@ -103,13 +100,3 @@ Ograniczenia: jeden seed, jedna książka i tłumaczenie, dwa warianty, krótki 
 2. Dłuższy trening doprowadził do najlepszego wyniku walidacyjnego w kroku 6000: CE=1,6225, PPL=5,0657. Checkpoint został wybrany na walidacji i poprawnie ponownie wczytany.
 3. Końcowa ocena na odłożonym teście wyniosła CE=1,6823, PPL=5,3778. Wynik dotyczy poziomu znaków i nie gwarantuje spójnego generowania długich tekstów.
 4. Checkpoint z konfiguracją i słownikiem jest gotowy do lab 08. Dalsze kroki to powtórzenie porównania dla kilku ziaren, dłuższy wspólny budżet oraz badanie dłuższych okien i jakości generacji.
-
-### Źródła
-
-- Materiały prowadzących: `zadanie_07_r.pdf`, `wstep_teoretyczny_07_r.pdf`, `cwiczenie_07_r.ipynb`; dane, notebook i sprawozdanie z laboratorium 6.
-- G. Orwell, „Rok 1984”, tłum. J. Fiedorczuk, Fundacja Wolne Lektury: [źródło tekstu](https://wolnelektury.pl/katalog/lektura/orwell-rok-1984/). Książka pochodzi z serwisu Wolne Lektury. [Licencja Wolnej Sztuki 1.3](https://artlibre.org/licence/lal/pl/).
-- PyTorch: [CrossEntropyLoss](https://docs.pytorch.org/docs/stable/generated/torch.nn.CrossEntropyLoss.html), [zapis i wczytywanie modeli](https://docs.pytorch.org/tutorials/beginner/saving_loading_models.html).
-
----
-
-Prowadzący: dr Tomasz Cieplak / mgr inż. Patryk Marek, rok akademicki 2026/27.
